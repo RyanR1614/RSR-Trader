@@ -1,12 +1,11 @@
 {
-  "cash": 50175.29489135742,
+  "cash": 52751.364837646484,
   "holdings": {
     "MSFT": 21,
     "GOOGL": 48,
     "TSLA": 42,
     "AMZN": 34,
-    "AAPL": 9,
-    "NVDA": 36
+    "AAPL": 16
   },
   "history": [
     {
@@ -5594,6 +5593,13 @@
       "holdings_value": 58992.0,
       "total": 109167.29,
       "return_pct": 9.1673
+    },
+    {
+      "date": "2026-12-04",
+      "cash": 52751.36,
+      "holdings_value": 54583.62,
+      "total": 107334.99,
+      "return_pct": 7.335
     }
   ],
   "trades": [
@@ -9124,6 +9130,22 @@
       "shares": 36,
       "price": 150.57,
       "value": 5420.52
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "AAPL",
+      "action": "BUY",
+      "shares": 7,
+      "price": 345.87,
+      "value": 2421.09
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "NVDA",
+      "action": "SELL",
+      "shares": 36,
+      "price": 138.81,
+      "value": 4997.16
     }
   ]
 }
