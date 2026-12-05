@@ -1,11 +1,11 @@
 {
-  "cash": 52751.364837646484,
+  "cash": 45657.56480407715,
   "holdings": {
     "MSFT": 21,
     "GOOGL": 48,
     "TSLA": 42,
-    "AMZN": 34,
-    "AAPL": 16
+    "AMZN": 51,
+    "AAPL": 24
   },
   "history": [
     {
@@ -5600,6 +5600,13 @@
       "holdings_value": 54583.62,
       "total": 107334.99,
       "return_pct": 7.335
+    },
+    {
+      "date": "2026-12-05",
+      "cash": 45657.56,
+      "holdings_value": 61677.42,
+      "total": 107334.99,
+      "return_pct": 7.335
     }
   ],
   "trades": [
@@ -9146,6 +9153,22 @@
       "shares": 36,
       "price": 138.81,
       "value": 4997.16
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "AAPL",
+      "action": "BUY",
+      "shares": 8,
+      "price": 345.87,
+      "value": 2766.96
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "AMZN",
+      "action": "BUY",
+      "shares": 17,
+      "price": 254.52,
+      "value": 4326.84
     }
   ]
 }
