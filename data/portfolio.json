@@ -1,11 +1,10 @@
 {
-  "cash": 51333.78426361084,
+  "cash": 61536.18416595459,
   "holdings": {
     "GOOGL": 48,
     "AMZN": 51,
     "MSFT": 16,
-    "TSLA": 29,
-    "NVDA": 80
+    "TSLA": 29
   },
   "history": [
     {
@@ -5635,6 +5634,13 @@
       "holdings_value": 52998.86,
       "total": 104332.64,
       "return_pct": 4.3326
+    },
+    {
+      "date": "2026-12-12",
+      "cash": 61536.18,
+      "holdings_value": 42941.18,
+      "total": 104477.36,
+      "return_pct": 4.4774
     }
   ],
   "trades": [
@@ -9269,6 +9275,14 @@
       "shares": 41,
       "price": 125.57,
       "value": 5148.37
+    },
+    {
+      "date": "2026-12-12",
+      "ticker": "NVDA",
+      "action": "SELL",
+      "shares": 80,
+      "price": 127.53,
+      "value": 10202.4
     }
   ]
 }
