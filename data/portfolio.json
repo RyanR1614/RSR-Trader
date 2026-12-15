@@ -1,9 +1,8 @@
 {
-  "cash": 61536.18416595459,
+  "cash": 68387.22420501709,
   "holdings": {
     "GOOGL": 48,
     "AMZN": 51,
-    "MSFT": 16,
     "TSLA": 29
   },
   "history": [
@@ -5641,6 +5640,13 @@
       "holdings_value": 42941.18,
       "total": 104477.36,
       "return_pct": 4.4774
+    },
+    {
+      "date": "2026-12-15",
+      "cash": 68387.22,
+      "holdings_value": 36228.13,
+      "total": 104615.35,
+      "return_pct": 4.6154
     }
   ],
   "trades": [
@@ -9283,6 +9289,14 @@
       "shares": 80,
       "price": 127.53,
       "value": 10202.4
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "MSFT",
+      "action": "SELL",
+      "shares": 16,
+      "price": 428.19,
+      "value": 6851.04
     }
   ]
 }
