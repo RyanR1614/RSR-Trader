@@ -5755,6 +5755,13 @@
       "holdings_value": 68554.16,
       "total": 108377.81,
       "return_pct": 8.3778
+    },
+    {
+      "date": "2026-12-25",
+      "cash": 39823.65,
+      "holdings_value": 68554.16,
+      "total": 108377.81,
+      "return_pct": 8.3778
     }
   ],
   "trades": [
