@@ -1,11 +1,10 @@
 {
-  "cash": 46345.49718475342,
+  "cash": 56823.46739959717,
   "holdings": {
     "GOOGL": 48,
     "AMZN": 51,
-    "TSLA": 33,
     "NVDA": 114,
-    "MSFT": 10
+    "MSFT": 15
   },
   "history": [
     {
@@ -5803,6 +5802,13 @@
       "holdings_value": 60016.89,
       "total": 106362.38,
       "return_pct": 6.3624
+    },
+    {
+      "date": "2027-01-01",
+      "cash": 56823.47,
+      "holdings_value": 49915.17,
+      "total": 106738.64,
+      "return_pct": 6.7386
     }
   ],
   "trades": [
@@ -9741,6 +9747,22 @@
       "shares": 5,
       "price": 456.7499,
       "value": 2283.75
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "MSFT",
+      "action": "BUY",
+      "shares": 5,
+      "price": 462.17,
+      "value": 2310.85
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "TSLA",
+      "action": "SELL",
+      "shares": 33,
+      "price": 387.54,
+      "value": 12788.82
     }
   ]
 }
