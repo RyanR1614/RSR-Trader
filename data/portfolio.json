@@ -1,11 +1,11 @@
 {
-  "cash": 52533.57750701904,
+  "cash": 48243.68761444092,
   "holdings": {
     "GOOGL": 48,
     "AMZN": 51,
     "NVDA": 114,
     "MSFT": 15,
-    "TSLA": 11
+    "TSLA": 22
   },
   "history": [
     {
@@ -5817,6 +5817,13 @@
       "holdings_value": 53793.46,
       "total": 106327.04,
       "return_pct": 6.327
+    },
+    {
+      "date": "2027-01-02",
+      "cash": 48243.69,
+      "holdings_value": 58083.35,
+      "total": 106327.04,
+      "return_pct": 6.327
     }
   ],
   "trades": [
@@ -9774,6 +9781,14 @@
     },
     {
       "date": "2027-01-01",
+      "ticker": "TSLA",
+      "action": "BUY",
+      "shares": 11,
+      "price": 389.99,
+      "value": 4289.89
+    },
+    {
+      "date": "2027-01-02",
       "ticker": "TSLA",
       "action": "BUY",
       "shares": 11,
